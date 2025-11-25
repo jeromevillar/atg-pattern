@@ -4,7 +4,7 @@ const WebSocket = require('ws');
 const Model = db.sunwukong;
 const {delay, startPing, stopPing, sendInitial, inflateAndParse, sliceArrayBuffer, sendSpin, saveSpin, sendCloseSpin} = require("../utils/common");
 
-let token = '982c438a41e543cfb00fedd83afd553c';
+let token = '9661f149706343e08ce4fac38277b10f';
 const gameCode = 'sunwukong';
 const minChip = 1;
 let userBalance = 0;
@@ -103,7 +103,7 @@ exports.loadPattern = async (req, res) => {
                             if (spinRes.engine.gameState[0].startFreeGame == true) {
                                 isFree = true;
                             }
-                            if (true) {
+                            if (isFree) {
                                 await saveSpin(Model, pattern, big, gameCode, minChip, win, isFree, userBalance);
                                 big++;
                             }

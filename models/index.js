@@ -25,5 +25,6 @@ db.scarletthreekingdoms = require("./scarletthreekingdoms.model")(sequelize, Seq
 db.stormofseth = require("./stormofseth.model")(sequelize, Sequelize);
 db.sunwukong = require("./sunwukong.model")(sequelize, Sequelize);
 db.curseandrebirth = require("./curseandrebirth.model")(sequelize, Sequelize);
+db.wuxia = require("./wuxia.model")(sequelize, Sequelize);
 
 module.exports = db;

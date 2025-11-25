@@ -28,6 +28,7 @@ require("./routes/scarletthreekingdoms.routes")(app);
 require("./routes/stormofseth.routes")(app);
 require("./routes/sunwukong.routes")(app);
 require("./routes/curseandrebirth.routes")(app);
+require("./routes/wuxia.routes")(app);
 
 // set port, listen for requests
 const PORT = process.env.PORT || 8083;
